@@ -18,3 +18,6 @@ Healthy, Rheumatoid Arthritis (RA), Lupus (SLE), Multiple Sclerosis (MS).
 
 ## How to run
 Run `autoimmune_project.R` in R or RStudio (uses the `nnet` package).
+## Plot
+
+![Vitamin D by diagnosis](vitamin_d_boxplot.png)
